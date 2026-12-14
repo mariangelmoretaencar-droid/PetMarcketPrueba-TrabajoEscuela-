@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetMarket | Tienda para mascotas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <div class="logo">
+            <h1>PetMarket</h1>
+            <p>Tu tienda para mascotas</p>
+        </div>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#categorias">Categorías</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- CARRITO -->
+        <div class="carrito">
+            <span id="contador">0</span>
+            Carrito
+        </div>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- SECCIÓN DE INICIO -->
+        <section id="inicio" class="banner">
+            <div class="banner-contenido">
+                <h2>El bienestar de tu mascota comienza aquí</h2>
+
+                <p>
+                    Encuentra alimentos y accesorios
+                    para tus mejores amigos.
+                </p>
+
+                <a href="#productos" class="boton">
+                    Ver productos
+                </a>
+            </div>
+        </section>
+
+
+        <!-- SECCIÓN DE CATEGORÍAS -->
+        <section id="categorias">
+
+            <h2>Nuestras categorías</h2>
+
+            <div class="categorias-contenedor">
+
+                <article class="categoria">
+                    <h3>Perros</h3>
+                    <p>Alimentos y Accesorios</p>
+                </article>
+
+                <article class="categoria">
+                    <h3>Gatos</h3>
+                    <p>Productos para gatos</p>
+                </article>
+
+                <article class="categoria">
+                    <h3>Aves</h3>
+                    <p>Alimentos para Aves</p>
+                </article>
+
+                <article class="categoria">
+                    <h3>Peces</h3>
+                    <p>Alimentos para Peces</p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section id="productos">
+
+            <h2>Productos Destacados</h2>
+
+            <div id="lista-productos" class="productos-contenedor">
+
+                <!-- Los productos se cargarán con JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCIÓN DE CONTACTO -->
+        <section id="contacto">
+
+            <h2>Contáctanos</h2>
+
+            <p>Estamos para ayudarte con tus mascotas.</p>
+
+            <form id="formulario-contacto">
+
+                <input
+                    type="text"
+                    placeholder="Nombre"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Correo electrónico"
+                    required
+                >
+
+                <textarea
+                    placeholder="Escribe tu mensaje"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Enviar Mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>
+            Copy; 2026 PetMarket.
+            <br>
+            Todos los derechos reservados.
+            <br>
+            Politécnico Salesiano Sagrado Corazón de Jesús.
+            <br>
+            © Desarrollo de Aplicaciones
+        </p>
+
+    </footer>
+
+</body>
+</html>
